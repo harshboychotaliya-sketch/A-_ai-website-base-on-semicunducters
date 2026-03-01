@@ -1,0 +1,12 @@
+src/components/AnalysisResults.tsx(9,5): error TS2657: JSX expressions must have one parent element.
+src/components/AnalysisResults.tsx(103,38): error TS1127: Invalid character.
+src/components/AnalysisResults.tsx(103,117): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/AnalysisResults.tsx(103,118): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/AnalysisResults.tsx(103,119): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/AnalysisResults.tsx(105,13): error TS1005: ')' expected.
+src/components/AnalysisResults.tsx(106,13): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/AnalysisResults.tsx(113,5): error TS1005: ')' expected.
+src/components/AnalysisResults.tsx(114,3): error TS1109: Expression expected.
+src/components/AnalysisResults.tsx(115,1): error TS1128: Declaration or statement expected.
+src/components/Sidebar.tsx(28,137): error TS1127: Invalid character.
+src/components/Sidebar.tsx(28,151): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
